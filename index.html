@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shravani Sawant | Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+.soft-glow{
+color:#ffffff;
+text-shadow:
+0 0 4px rgba(255,255,255,0.6),
+0 0 8px rgba(255,255,255,0.3);
+}
+
+.fade-in{
+opacity:0;
+transform:translateY(30px);
+transition:all 0.8s ease;
+}
+
+.fade-in.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+/* Scroll Progress */
+
+#progress-bar{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+background:#10b981;
+width:0%;
+z-index:100;
+}
+
+/* navbar hover underline */
+
+nav a::after{
+content:"";
+display:block;
+height:2px;
+width:0;
+background:#10b981;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+</style>
+</head>
+
+<body class="bg-black text-gray-200 font-sans scroll-smooth">
+
+<div id="progress-bar"></div>
+
+<div class="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_30%_20%,rgba(16,185,129,0.15),transparent_40%),radial-gradient(circle_at_70%_80%,rgba(16,185,129,0.1),transparent_40%)]"></div>
+
+<!-- NAVBAR -->
+
+<nav class="flex justify-between items-center px-8 py-4 bg-gray-950 shadow-md sticky top-0 z-50">
+
+<h1 class="text-xl font-bold text-emerald-400">
+Shravani Sawant
+</h1>
+
+<div class="space-x-6 text-gray-400 hidden md:block">
+<a href="#about" class="hover:text-emerald-400 transition">About</a>
+<a href="#skills" class="hover:text-emerald-400 transition">Skills</a>
+<a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+<a href="#experience" class="hover:text-emerald-400 transition">Experience</a>
+<a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6 fade-in">
+
+<img src="profile.jpeg"
+class="w-40 h-40 rounded-full mb-6 border-4 border-emerald-500 shadow-lg">
+
+<h2 class="text-5xl font-bold mb-4 soft-glow">
+Shravani Sawant
+</h2>
+
+<p class="text-emerald-400 text-xl mb-6">
+Engineering Student | Web Developer | Systems Builder
+</p>
+
+<p class="text-gray-400 max-w-3xl">
+I build modern responsive web applications supported by strong data structure and system-level foundations.
+My focus is on creating scalable, efficient, and thoughtfully engineered digital solutions.
+</p>
+
+<div class="mt-8 flex gap-4 justify-center">
+
+<a href="#projects"
+class="bg-emerald-500 px-6 py-3 rounded-lg text-black font-semibold hover:bg-emerald-400 transition">
+View Projects
+</a>
+
+<a href="resume.pdf"
+class="border border-emerald-500 px-6 py-3 rounded-lg text-emerald-400 hover:bg-emerald-500 hover:text-black transition">
+Download Resume
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="py-20 px-10 max-w-5xl mx-auto fade-in">
+
+<h3 class="text-3xl font-semibold text-emerald-400 mb-6">
+About Me
+</h3>
+
+<p class="text-gray-300 mb-6">
+I am an engineering student focused on web development and full-stack system design.
+I enjoy translating core computer science principles into interactive real-world applications.
+</p>
+
+<ul class="list-disc list-inside text-gray-400 space-y-2 mb-6">
+<li>Modern responsive web development</li>
+<li>Structured backend logic</li>
+<li>Interactive UI design</li>
+<li>Data structure driven architecture</li>
+</ul>
+
+<p class="text-gray-300">
+I believe impactful software combines clean user experience with strong internal logic.
+My goal is to design systems that are scalable, maintainable, and performance oriented.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="py-20 bg-gray-950 px-10 fade-in">
+
+<div class="max-w-6xl mx-auto">
+
+<h3 class="text-3xl font-semibold text-emerald-400 mb-10">
+Technical Skills
+</h3>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div>
+
+<h4 class="text-xl font-bold mb-4">
+Web Technologies
+</h4>
+
+<ul class="space-y-2 text-gray-400">
+<li>HTML5</li>
+<li>CSS3</li>
+<li>Tailwind CSS</li>
+<li>Bootstrap</li>
+</ul>
+
+</div>
+
+<div>
+
+<h4 class="text-xl font-bold mb-4">
+Core Concepts
+</h4>
+
+<ul class="space-y-2 text-gray-400">
+<li>Web Application Architecture</li>
+<li>Frontend Backend Integration</li>
+<li>Operating System Concepts</li>
+<li>DBMS Fundamentals</li>
+<li>Problem Solving</li>
+</ul>
+
+</div>
+
+<div>
+
+<h4 class="text-xl font-bold mb-4">
+Tools
+</h4>
+
+<ul class="space-y-2 text-gray-400">
+<li>Git</li>
+<li>VS Code</li>
+<li>Dev C++</li>
+<li>DOSBox (MASM 8086)</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="py-20 px-10 max-w-6xl mx-auto fade-in">
+
+<h3 class="text-3xl font-semibold text-emerald-400 mb-10">
+Projects
+</h3>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<!-- Project 1 -->
+
+<div class="bg-gray-900 p-6 rounded-xl border border-gray-800 hover:border-emerald-400 hover:shadow-emerald-400/20 transition">
+
+<h4 class="text-xl font-bold mb-2">
+Placement Preparation System
+</h4>
+
+<ul class="list-disc list-inside text-gray-400 space-y-1">
+<li>Structured preparation planning</li>
+<li>Topic wise tracking system</li>
+<li>Progress monitoring dashboard</li>
+<li>Goal based organization</li>
+</ul>
+
+<p class="text-sm text-emerald-400 mt-3">
+HTML • CSS • JavaScript
+</p>
+
+<a href="#" class="text-emerald-400 hover:underline mt-3 inline-block">
+View Code →
+</a>
+
+</div>
+
+<!-- Project 2 -->
+
+<div class="bg-gray-900 p-6 rounded-xl border border-gray-800 hover:border-emerald-400 hover:shadow-emerald-400/20 transition">
+
+<h4 class="text-xl font-bold mb-2">
+Job Application Tracker
+</h4>
+
+<ul class="list-disc list-inside text-gray-400 space-y-1">
+<li>Company application tracking</li>
+<li>Interview stage monitoring</li>
+<li>Status based filtering</li>
+<li>Application history logging</li>
+</ul>
+
+<p class="text-sm text-emerald-400 mt-3">
+JavaScript • Local Storage
+</p>
+
+<a href="#" class="text-emerald-400 hover:underline mt-3 inline-block">
+View Code →
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience" class="py-20 bg-gray-950 px-10 fade-in">
+
+<div class="max-w-5xl mx-auto">
+
+<h3 class="text-3xl font-semibold text-emerald-400 mb-6">
+Experience & Leadership
+</h3>
+
+<div class="bg-gray-900 p-6 rounded-xl border border-gray-800 hover:border-emerald-400 transition">
+
+<h4 class="text-xl font-bold mb-1">
+CSI VIT – Event Council Member
+</h4>
+
+<p class="text-sm text-gray-500 mb-3">
+2025 – Present
+</p>
+
+<ul class="list-disc list-inside text-gray-400 space-y-2">
+<li>Managed technical and non technical events</li>
+<li>Coordinated teams and managed execution flow</li>
+<li>Worked on structured planning and documentation</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="py-20 bg-black text-center fade-in">
+
+<h3 class="text-3xl font-semibold text-emerald-400 mb-6">
+Contact
+</h3>
+
+<a href="https://www.linkedin.com/in/shravanisawant19/"
+class="text-emerald-400 hover:underline mx-2">
+LinkedIn |
+</a>
+
+<a href="https://github.com/shrvniii"
+class="text-emerald-400 hover:underline mx-2">
+GitHub |
+</a>
+
+<a href="mailto:shravanisantosh0719@gmail.com"
+class="text-emerald-400 hover:underline mx-2">
+Email
+</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="text-center py-6 text-gray-500 border-t border-gray-800">
+© 2026 Shravani Sawant • Built with Tailwind CSS
+</footer>
+
+<script>
+
+/* fade animation */
+
+const faders=document.querySelectorAll('.fade-in');
+
+const appearOptions={threshold:0.2};
+
+const appearOnScroll=new IntersectionObserver(function(entries,observer){
+
+entries.forEach(entry=>{
+if(!entry.isIntersecting) return;
+
+entry.target.classList.add('visible');
+observer.unobserve(entry.target);
+});
+
+},appearOptions);
+
+faders.forEach(fader=>{
+appearOnScroll.observe(fader);
+});
+
+/* scroll progress bar */
+
+window.onscroll=function(){
+
+let winScroll=document.body.scrollTop||document.documentElement.scrollTop;
+
+let height=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+
+let scrolled=(winScroll/height)*100;
+
+document.getElementById("progress-bar").style.width=scrolled+"%";
+
+};
+
+</script>
+
+</body>
+</html>

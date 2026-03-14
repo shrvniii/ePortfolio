@@ -1,0 +1,78 @@
+/* Neon White Name */
+.neon-name {
+  color: #ffffff;
+  text-shadow:
+    0 0 5px rgba(255,255,255,0.5),
+    0 0 10px rgba(255,255,255,0.3),
+    0 0 20px rgba(255,255,255,0.15);
+}
+
+/* Navbar Hover */
+.nav-link {
+  position: relative;
+  color: #cbd5e1;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #34d399;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background-color: #34d399;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Section Heading */
+.section-heading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #34d399;
+  margin-bottom: 2rem;
+}
+
+/* Skills */
+.skill-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.skill-list {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+/* Project Card */
+.project-card {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #34d399;
+}
+
+/* Project */
+.project-tech {
+  color: #64748b;
+  margin-bottom: 1rem;
+}
+
+.project-list {
+  color: #94a3b8;
+  line-height: 1.8;
+}
